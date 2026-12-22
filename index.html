@@ -4,6 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Bayazit BTC-Terminal</title>
+<meta name="description" content="Bitcoin live im Terminal – Bildschirm bleibt wach.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Bayazit BTC-Terminal">
+<meta property="og:description" content="Bitcoin live im Terminal – Bildschirm bleibt wach.">
+<meta property="og:url" content="https://btc.kompassapps.de/">
+<meta property="og:image" content="https://btc.kompassapps.de/vorschau.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0a0e14">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -611,5 +621,9 @@ updateWakeUI();
 if(store.get('locked',false)) lockOn();
 })();
 </script>
+<script src="kompass-start.js"></script>
+<script src="kompass-farben.js"></script>
+<script>if("serviceWorker" in navigator&&location.protocol==="https:"&&/kompassapps\.de$/.test(location.hostname))navigator.serviceWorker.register("sw.js").catch(function(){})</script>
+<style id="schmal">@media(max-width:380px){header .btns{flex-wrap:wrap}}</style>
 </body>
 </html>
